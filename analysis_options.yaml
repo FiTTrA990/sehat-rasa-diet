@@ -1,0 +1,20 @@
+analyzer:
+  errors:
+    # SDK Flutter lokal (master v3.47) menandai material.dart sebagai deprecated
+    deprecated_member_use: ignore
+  exclude:
+    - flutter/**
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    avoid_print: true
